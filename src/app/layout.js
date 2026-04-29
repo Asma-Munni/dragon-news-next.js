@@ -1,3 +1,7 @@
+import dns from "dns";
+dns.setDefaultResultOrder("ipv4first");
+
+
 import {Montserrat, Poppins } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/shared/Header";
